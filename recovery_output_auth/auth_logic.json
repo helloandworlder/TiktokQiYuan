@@ -1,0 +1,50 @@
+{
+  "local_license_path": "license.lic",
+  "local_verifiers": [
+    "get_expired_check.sh",
+    "get_expired_check.bat"
+  ],
+  "machine_fingerprint_scripts": [
+    "get_device_fingerprint.sh",
+    "get_device_fingerprint.bat"
+  ],
+  "base_url": "http://127.0.0.1:9802",
+  "remote_http_base_url": "http://127.0.0.1:34781/api",
+  "remote_http_base_url_list": [
+    "http://127.0.0.1:34781/api"
+  ],
+  "tenant_id": "591237",
+  "client_id": "tiktok",
+  "client_secret": "tk_laozhou",
+  "client_code": "tkqy",
+  "account_endpoints": [
+    "/account/get_login_qr_data",
+    "/account/login",
+    "/account/check",
+    "/account/info",
+    "/account/activate",
+    "/account/reset_password",
+    "/account/get_open_times",
+    "/account/exchange",
+    "/account/logout",
+    "/account/version"
+  ],
+  "activation_flow_detected": true,
+  "exchange_flow_detected": true,
+  "activation_status_codes": [
+    404
+  ],
+  "exchange_status_codes": [
+    401
+  ],
+  "activation_input_fields": [
+    "inviteCode",
+    "device_no",
+    "deviceNo"
+  ],
+  "exchange_input_fields": [
+    "redeemCode",
+    "device_no",
+    "deviceNo"
+  ]
+}

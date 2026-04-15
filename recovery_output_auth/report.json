@@ -1,0 +1,30 @@
+{
+  "bundle": {
+    "root": "/Users/yuxi/SynexIM/TiktokQiYuan/.tmp_tk_extract",
+    "launcher": "TK起源.exe",
+    "app_asar": "resources/app.asar",
+    "has_electron_bundle": true,
+    "service_executables": [
+      "jike.exe",
+      "pskill.exe",
+      "pskill64.exe",
+      "tk_proxy_server.exe"
+    ]
+  },
+  "services": {
+    "jike.exe": {
+      "python_version": "3.9",
+      "pyarmor_family": "pytransform",
+      "has_mitmproxy": false,
+      "has_windivert": false,
+      "entry_count": 2781
+    },
+    "tk_proxy_server.exe": {
+      "python_version": "3.9",
+      "pyarmor_family": "pytransform",
+      "has_mitmproxy": true,
+      "has_windivert": true,
+      "entry_count": 87
+    }
+  }
+}

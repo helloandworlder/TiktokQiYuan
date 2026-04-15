@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+.venv_nsis/
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.tmp_tk_extract/
+auth-service-data.json
+tkqy-auth-service.spec
+refers/*.exe
+recovery_output*/pyinstaller/**/playwright/driver/node.exe

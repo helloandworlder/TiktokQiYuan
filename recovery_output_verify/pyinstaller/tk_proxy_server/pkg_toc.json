@@ -1,0 +1,611 @@
+[
+  {
+    "name": "struct",
+    "typecode": "m",
+    "is_compressed": true,
+    "length": 199,
+    "uncompressed_length": 269
+  },
+  {
+    "name": "pyimod01_archive",
+    "typecode": "m",
+    "is_compressed": true,
+    "length": 2008,
+    "uncompressed_length": 3700
+  },
+  {
+    "name": "pyimod02_importers",
+    "typecode": "m",
+    "is_compressed": true,
+    "length": 7671,
+    "uncompressed_length": 17413
+  },
+  {
+    "name": "pyimod03_ctypes",
+    "typecode": "m",
+    "is_compressed": true,
+    "length": 1760,
+    "uncompressed_length": 4029
+  },
+  {
+    "name": "pyimod04_pywin32",
+    "typecode": "m",
+    "is_compressed": true,
+    "length": 644,
+    "uncompressed_length": 1074
+  },
+  {
+    "name": "pyiboot01_bootstrap",
+    "typecode": "s",
+    "is_compressed": true,
+    "length": 603,
+    "uncompressed_length": 851
+  },
+  {
+    "name": "pyi_rth_pkgutil",
+    "typecode": "s",
+    "is_compressed": true,
+    "length": 912,
+    "uncompressed_length": 1462
+  },
+  {
+    "name": "pyi_rth_multiprocessing",
+    "typecode": "s",
+    "is_compressed": true,
+    "length": 1327,
+    "uncompressed_length": 2495
+  },
+  {
+    "name": "pyi_rth_inspect",
+    "typecode": "s",
+    "is_compressed": true,
+    "length": 542,
+    "uncompressed_length": 853
+  },
+  {
+    "name": "tk_proxy_server",
+    "typecode": "s",
+    "is_compressed": true,
+    "length": 7924,
+    "uncompressed_length": 7913
+  },
+  {
+    "name": "VCRUNTIME140.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 52388,
+    "uncompressed_length": 101672
+  },
+  {
+    "name": "VCRUNTIME140_1.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 22302,
+    "uncompressed_length": 44328
+  },
+  {
+    "name": "_asyncio.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 27916,
+    "uncompressed_length": 63504
+  },
+  {
+    "name": "_brotli.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 378806,
+    "uncompressed_length": 881664
+  },
+  {
+    "name": "_bz2.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 43961,
+    "uncompressed_length": 85008
+  },
+  {
+    "name": "_cffi_backend.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 81125,
+    "uncompressed_length": 181248
+  },
+  {
+    "name": "_ctypes.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 55999,
+    "uncompressed_length": 124944
+  },
+  {
+    "name": "_decimal.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 127521,
+    "uncompressed_length": 270352
+  },
+  {
+    "name": "_hashlib.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 27710,
+    "uncompressed_length": 64528
+  },
+  {
+    "name": "_lzma.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 88657,
+    "uncompressed_length": 161296
+  },
+  {
+    "name": "_multiprocessing.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 14894,
+    "uncompressed_length": 28688
+  },
+  {
+    "name": "_overlapped.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 22018,
+    "uncompressed_length": 45072
+  },
+  {
+    "name": "_pytransform.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 387852,
+    "uncompressed_length": 1165824
+  },
+  {
+    "name": "_queue.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 14444,
+    "uncompressed_length": 28176
+  },
+  {
+    "name": "_ruamel_yaml.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 114934,
+    "uncompressed_length": 269312
+  },
+  {
+    "name": "_socket.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 36134,
+    "uncompressed_length": 78864
+  },
+  {
+    "name": "_ssl.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 61447,
+    "uncompressed_length": 153104
+  },
+  {
+    "name": "_uuid.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 11735,
+    "uncompressed_length": 22032
+  },
+  {
+    "name": "base_library.zip",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 229454,
+    "uncompressed_length": 842166
+  },
+  {
+    "name": "certifi\\cacert.pem",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 157527,
+    "uncompressed_length": 290282
+  },
+  {
+    "name": "certifi\\py.typed",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 8,
+    "uncompressed_length": 0
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\INSTALLER",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 12,
+    "uncompressed_length": 4
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\LICENSE",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 211,
+    "uncompressed_length": 329
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\LICENSE.APACHE",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 3971,
+    "uncompressed_length": 11562
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\LICENSE.BSD",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 813,
+    "uncompressed_length": 1559
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\LICENSE.PSF",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1224,
+    "uncompressed_length": 2456
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\METADATA",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1775,
+    "uncompressed_length": 5419
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\RECORD",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 4819,
+    "uncompressed_length": 15718
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\WHEEL",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 106,
+    "uncompressed_length": 100
+  },
+  {
+    "name": "cryptography-38.0.4.dist-info\\top_level.txt",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 21,
+    "uncompressed_length": 13
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_openssl.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1691703,
+    "uncompressed_length": 3970560
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 565977,
+    "uncompressed_length": 1602048
+  },
+  {
+    "name": "importlib_metadata-7.0.1.dist-info\\INSTALLER",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 12,
+    "uncompressed_length": 4
+  },
+  {
+    "name": "importlib_metadata-7.0.1.dist-info\\LICENSE",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 3956,
+    "uncompressed_length": 11358
+  },
+  {
+    "name": "importlib_metadata-7.0.1.dist-info\\METADATA",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1696,
+    "uncompressed_length": 4926
+  },
+  {
+    "name": "importlib_metadata-7.0.1.dist-info\\RECORD",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 891,
+    "uncompressed_length": 2097
+  },
+  {
+    "name": "importlib_metadata-7.0.1.dist-info\\WHEEL",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 98,
+    "uncompressed_length": 92
+  },
+  {
+    "name": "importlib_metadata-7.0.1.dist-info\\top_level.txt",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 27,
+    "uncompressed_length": 19
+  },
+  {
+    "name": "libcrypto-1_1.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1295853,
+    "uncompressed_length": 3399200
+  },
+  {
+    "name": "libffi-7.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 18268,
+    "uncompressed_length": 32792
+  },
+  {
+    "name": "libssl-1_1.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 241937,
+    "uncompressed_length": 689184
+  },
+  {
+    "name": "markupsafe\\_speedups.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 6992,
+    "uncompressed_length": 15872
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\static\\bootstrap.min.css",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 23741,
+    "uncompressed_length": 160257
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\static\\images\\favicon.ico",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1960,
+    "uncompressed_length": 5430
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\static\\images\\mitmproxy-long.png",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 114256,
+    "uncompressed_length": 123829
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\static\\mitmproxy.css",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 300,
+    "uncompressed_length": 640
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\icons\\android-brands.svg",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 337,
+    "uncompressed_length": 535
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\icons\\apple-brands.svg",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 413,
+    "uncompressed_length": 665
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\icons\\certificate-solid.svg",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 564,
+    "uncompressed_length": 1073
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\icons\\firefox-browser-brands.svg",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1016,
+    "uncompressed_length": 1850
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\icons\\linux-brands.svg",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1772,
+    "uncompressed_length": 3718
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\icons\\windows-brands.svg",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 266,
+    "uncompressed_length": 369
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\index.html",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 2296,
+    "uncompressed_length": 6278
+  },
+  {
+    "name": "mitmproxy\\addons\\onboardingapp\\templates\\layout.html",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 376,
+    "uncompressed_length": 804
+  },
+  {
+    "name": "mitmproxy_wireguard\\mitmproxy_wireguard.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 713925,
+    "uncompressed_length": 1864192
+  },
+  {
+    "name": "msgpack\\_cmsgpack.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 59871,
+    "uncompressed_length": 134656
+  },
+  {
+    "name": "publicsuffix2\\mpl-2.0.LICENSE",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 5387,
+    "uncompressed_length": 16934
+  },
+  {
+    "name": "publicsuffix2\\public_suffix_list.ABOUT",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 201,
+    "uncompressed_length": 309
+  },
+  {
+    "name": "publicsuffix2\\public_suffix_list.dat",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 70786,
+    "uncompressed_length": 218101
+  },
+  {
+    "name": "pydivert\\windivert_dll\\WinDivert32.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 9717,
+    "uncompressed_length": 17920
+  },
+  {
+    "name": "pydivert\\windivert_dll\\WinDivert32.sys",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 22529,
+    "uncompressed_length": 40904
+  },
+  {
+    "name": "pydivert\\windivert_dll\\WinDivert64.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 11095,
+    "uncompressed_length": 22528
+  },
+  {
+    "name": "pydivert\\windivert_dll\\WinDivert64.sys",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 24516,
+    "uncompressed_length": 47560
+  },
+  {
+    "name": "pyexpat.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 89837,
+    "uncompressed_length": 188944
+  },
+  {
+    "name": "python3.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 18192,
+    "uncompressed_length": 58384
+  },
+  {
+    "name": "python39.dll",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1966215,
+    "uncompressed_length": 4457488
+  },
+  {
+    "name": "select.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 14495,
+    "uncompressed_length": 27152
+  },
+  {
+    "name": "tornado\\speedups.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 4850,
+    "uncompressed_length": 10752
+  },
+  {
+    "name": "unicodedata.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 405761,
+    "uncompressed_length": 1119760
+  },
+  {
+    "name": "werkzeug-3.0.1.dist-info\\INSTALLER",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 12,
+    "uncompressed_length": 4
+  },
+  {
+    "name": "werkzeug-3.0.1.dist-info\\LICENSE.rst",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 776,
+    "uncompressed_length": 1475
+  },
+  {
+    "name": "werkzeug-3.0.1.dist-info\\METADATA",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 1738,
+    "uncompressed_length": 4093
+  },
+  {
+    "name": "werkzeug-3.0.1.dist-info\\RECORD",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 3563,
+    "uncompressed_length": 9097
+  },
+  {
+    "name": "werkzeug-3.0.1.dist-info\\WHEEL",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 88,
+    "uncompressed_length": 81
+  },
+  {
+    "name": "zstandard\\_cffi.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 306197,
+    "uncompressed_length": 786432
+  },
+  {
+    "name": "zstandard\\backend_c.cp39-win_amd64.pyd",
+    "typecode": "b",
+    "is_compressed": true,
+    "length": 262840,
+    "uncompressed_length": 662016
+  },
+  {
+    "name": "PYZ-00.pyz",
+    "typecode": "z",
+    "is_compressed": false,
+    "length": 5032323,
+    "uncompressed_length": 5032323
+  }
+]

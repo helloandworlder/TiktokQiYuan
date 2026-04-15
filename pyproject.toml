@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tkqy-recover"
+version = "0.1.0"
+description = "Static recovery tooling for the TK起源 installer bundle"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.135,<0.136",
+    "uvicorn>=0.44,<0.45",
+]
+
+[project.scripts]
+tkqy-recover = "tkqy_recover.cli:main"
+tkqy-auth-service = "tkqy_auth_service.server:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
